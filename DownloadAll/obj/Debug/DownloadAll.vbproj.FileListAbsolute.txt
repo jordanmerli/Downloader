@@ -1,0 +1,44 @@
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\bin\Debug\DownloadAll.exe
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\bin\Debug\DownloadAll.pdb
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\bin\Debug\DownloadAll.xml
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.Form1.resources
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.Resources.resources
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.vbproj.GenerateResource.Cache
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.exe
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.xml
+C:\Users\Molin Mauro\AppData\Local\Temporary Projects\DownloadAll\obj\Debug\DownloadAll.pdb
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.exe
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.xml
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.pdb
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\bin\Debug\DownloadAll.exe
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\bin\Debug\DownloadAll.pdb
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\bin\Debug\DownloadAll.xml
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\ResolveAssemblyReference.cache
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.Form1.resources
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.Resources.resources
+D:\Molin Mauro\FEMA Corporation\Software\VB2008\DownloadAll\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.vbproj.GenerateResource.Cache
+C:\Users\MERLI\Downloads\DownloadAll_Prj\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.exe
+C:\Users\MERLI\Downloads\DownloadAll_Prj\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.xml
+C:\Users\MERLI\Downloads\DownloadAll_Prj\DownloadAll Prj\DownloadAll\obj\Debug\DownloadAll.pdb
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\bin\Debug\Donwloader.exe
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\bin\Debug\Donwloader.pdb
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\bin\Debug\Donwloader.xml
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Downloader.Form1.resources
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Downloader.Resources.resources
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Donwloader.exe
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Donwloader.xml
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Donwloader.pdb
+C:\Users\MERLI\Desktop\Giada & Jordan\Nanoteck™\Progetti\DownloadAll Prj\DownloadAll\obj\Debug\Downloader.Form2.resources
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\Donwloader.exe
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\Donwloader.xml
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\Donwloader.pdb
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\bin\Debug\Donwloader.exe
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\bin\Debug\Donwloader.pdb
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\bin\Debug\Donwloader.xml
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\Downloader.Form1.resources
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\Downloader.Resources.resources
+C:\Users\GiadaJordan\Desktop\Giada & Jordan\Nanoteck™\Progetti\Downloader\Downloader\DownloadAll\obj\Debug\DownloadAll.vbproj.GenerateResource.Cache

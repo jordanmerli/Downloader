@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="DownloadAll Prj">
+</Property><Property Name="File di soluzione" Value="C:\Users\MERLI\Downloads\DownloadAll_Prj\DownloadAll Prj\DownloadAll Prj.sln">
+</Property><Property Name="Date" Value="domenica 25 maggio 2014">
+</Property><Property Name="Time" Value="11:10">
+</Property></Properties><Event ErrorLevel="0" Project="DownloadAll" Source="DownloadAll\DownloadAll.vbproj" Description="Conversione progetto completata">
+</Event><Event ErrorLevel="3" Project="DownloadAll" Source="DownloadAll\DownloadAll.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="DownloadAll Prj.sln" Description="Soluzione convertita correttamente">
+</Event><Event ErrorLevel="3" Project="" Source="DownloadAll Prj.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="DownloadAll" Source="DownloadAll\DownloadAll.vbproj" Description="Analisi completa: aggiornamento non necessario per i file di progetto.">
+</Event></UpgradeLog>
